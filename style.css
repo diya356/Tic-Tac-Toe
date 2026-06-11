@@ -1,0 +1,82 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f0d0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.subtitle{
+    margin-bottom:20px;
+    color:#333;
+}
+
+.container{
+    text-align:center;
+    background:#e7dfb5;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+.scoreboard{
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+h1{
+    margin-bottom:15px;
+}
+
+#status{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    gap:5px;
+    justify-content:center;
+}
+
+.cell{
+    width:100px;
+    height:100px;
+    background:#78c850;
+    border:4px solid #8b0000;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:50px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.cell:hover{
+    transform:scale(1.05);
+    background:#8fd65f;
+}
+
+button{
+    margin-top:20px;
+    background:#90EE90;
+    color:#000400;
+    border:none;
+    padding:12px 25px;
+    border-radius:15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#7CFC00;
+    transform:scale(1.05);
+}
+
+.winner{
+    background-color: lightgreen;
+}
